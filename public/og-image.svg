@@ -1,0 +1,53 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="900" cy="200" r="360" fill="url(#glow)" />
+
+  <!-- Abstract stadium bowl motif, echoing the hero illustration -->
+  <g opacity="0.5" transform="translate(760,420)">
+    <ellipse cx="0" cy="0" rx="260" ry="150" fill="none" stroke="#1e293b" stroke-width="2" />
+    <ellipse cx="0" cy="0" rx="200" ry="115" fill="none" stroke="#1e293b" stroke-width="2" />
+    <ellipse cx="0" cy="0" rx="140" ry="80" fill="none" stroke="#2563eb" stroke-width="2" opacity="0.6" />
+  </g>
+
+  <!-- Logo mark -->
+  <rect x="96" y="96" width="72" height="72" rx="18" fill="#2563eb" />
+  <path
+    d="M132 118c-11.25 0-20.25 9-20.25 20.25 0 8.1 4.725 15.075 11.475 18.45"
+    stroke="white"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    fill="none"
+    opacity="0.9"
+  />
+  <path
+    d="M132 158.25c11.25 0 20.25-9 20.25-20.25 0-8.1-4.725-15.075-11.475-18.45"
+    stroke="white"
+    stroke-width="4.5"
+    stroke-linecap="round"
+    fill="none"
+    opacity="0.9"
+  />
+  <circle cx="132" cy="138.25" r="6.75" fill="white" />
+
+  <text x="96" y="250" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="600" fill="#f8fafc">
+    StadiumOS <tspan fill="#60a5fa">AI</tspan>
+  </text>
+  <text x="98" y="300" font-family="Inter, system-ui, sans-serif" font-size="26" fill="#94a3b8">
+    The operating system for world-class stadiums
+  </text>
+
+  <text x="98" y="360" font-family="Inter, system-ui, sans-serif" font-size="18" fill="#64748b">
+    Built for FIFA World Cup 2026 · GenAI operations intelligence
+  </text>
+</svg>
